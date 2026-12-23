@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+; Desativa completamente as atualizações automáticas
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU]
+"NoAutoUpdate"=dword:00000001
+"AUOptions"=dword:00000002
+
+; Bloqueia atualizações de drivers e upgrade para Windows 11
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate]
+"DisableOSUpgrade"=dword:00000001
+"ExcludeWUDriversInQualityUpdate"=dword:00000001
+
+; Impede reinício automático com usuário logado
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU]
+"NoAutoRebootWithLoggedOnUsers"=dword:00000001
+
+; Oculta opções de atualização no menu Configurações
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer]
+"SettingsPageVisibility"="hide:windowsupdate"
