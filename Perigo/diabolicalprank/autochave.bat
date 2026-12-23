@@ -1,0 +1,1 @@
+veyon-cli authkeys import Laboratorio2024 proflab_public_key.pem

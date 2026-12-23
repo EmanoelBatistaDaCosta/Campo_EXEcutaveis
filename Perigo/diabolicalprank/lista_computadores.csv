@@ -1,0 +1,12 @@
+Name,Host,Mac,Location
+Gateway,10.106.77.1,00-10-f3-32-fc-6b,Laboratorio
+PC_10,10.106.77.10,d0-94-66-db-2d-a3,Laboratorio
+PC_27,10.106.77.27,d0-94-66-db-4b-1e,Laboratorio
+Broadcast_77,10.106.77.255,ff-ff-ff-ff-ff-ff,Laboratorio
+Multicast_22,224.0.0.22,01-00-5e-00-00-16,Laboratorio
+Multicast_251,224.0.0.251,01-00-5e-00-00-fb,Laboratorio
+Multicast_252,224.0.0.252,01-00-5e-00-00-fc,Laboratorio
+Multicast_Discovery,239.255.255.250,01-00-5e-7f-ff-fa,Laboratorio
+Global_Broadcast,255.255.255.255,ff-ff-ff-ff-ff-ff,Laboratorio
+Virtual_Net,192.168.56.255,ff-ff-ff-ff-ff-ff,Laboratorio
+WSL_Net,172.30.79.255,ff-ff-ff-ff-ff-ff,Laboratorio
